@@ -1,0 +1,36 @@
+{
+	"model": {
+		"d_model": 128,
+		"num_heads": 4,
+		"num_layers": 2,
+		"d_ff": 512,
+		"max_seq_len": 256,
+		"dropout": 0.1
+	},
+	"training": {
+		"batch_size": 32,
+		"num_epochs": 5,
+		"learning_rate": 0.0003,
+		"warmup_steps": 4000,
+		"max_grad_norm": 1.0
+	},
+	"dataset": {
+		"dataset_name": "glue",
+		"dataset_config_name": "sst2",
+		"text_column": "sentence",
+		"label_column": "label",
+		"dataset_cache_dir": null
+	},
+	"paths": {
+		"artifacts_dir": "artifacts",
+		"vocab_path": "artifacts/vocab.json",
+		"label_map_path": "artifacts/label_map.json",
+		"training_config_path": "artifacts/training_config.json",
+		"logs_dir": "logs",
+		"logs_path": "logs/training_metrics.csv",
+		"models_dir": "models",
+		"model_output_path": "models/final_model.pth",
+		"snapshots_dir": "snapshots",
+		"verification_dir": "verification"
+	}
+}

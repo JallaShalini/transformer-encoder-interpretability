@@ -1,0 +1,12 @@
+torch
+torchvision
+datasets
+streamlit
+matplotlib
+plotly
+altair
+pandas
+numpy
+pyyaml
+pytest
+requests
